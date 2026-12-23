@@ -1,25 +1,18 @@
-# Household Magic for Pathfinder 2e
+# Household Magic for Pathfinder 2e and Starfinder 2e
 
-Ever found it weird that you need take an entire cantrip slot just to be able to magically ignite a candle or that you, as a wizard, can't really do any basic mundaine magic whie being able to cast extremely powerful spells? 
+Ever found it weird that you need to dedicate an entire cantrip slot just to magically ignite a candle, dry your shirt or really do any kind of basic magic?
 
-Household Magic fixes this by taking weaker or rarely used cantrips and just... allowing anybody with Cast a Spell activity to use them. No restrictions, no cantrip slots wasted.
+Household Magic fixes that!
 
-Household Magic is a free bonus feat that all magic users can take. This feat allows to cast the following cantrips for free and without affecting the cantrip limit:
-- Prestidigitation
-- Approximate
-- Illuminate
-- Sigil
-- Time Sense
-- Glamorize
-- Draw Moisture
-- Artistic Recollection
-- Create Earthen Facsimile
-- Simple Illusion
+This module adds a new Household Magic bonus feat that all casters receive for free and that can be taken by non-castes as a general feat.
+It adds a Household Magic cantrip that doesn't take up a cantrip slot and acts as suped up Prestidigitation with some additional effects:
 
-Household Magic also includes a new *Simple Illusion* cantrip which, as the name suggests, allows to create basic illusions.
+![cantrip](assets/household-magic-cantrip.png)
 
-*Balance considerations:* This rule doesn't really affect the balance or make casters any stronger. All +1 bonuses from the cantrips are removed and the cantrips included in Household Magic
-are mostly there to make roleplaying as a magic user more fun and interesting without taking up valuable cantrip slots.
+*Balance considerations:* In order to keep the cantrip description from becoming a wall of text, most of the usual Pathfinder restrictions
+were cut and the wording was deliberately kept pretty loose. This means that the duty not to abuse Household Magic is on the GM and the players themselves.
+This cantrip is meant to give players fun roleplay options, not to be used in a 4D scheme to break the game. Keep this in mind. : - )
+
 
 ## Installation
 
@@ -32,11 +25,11 @@ https://github.com/Martenfur/pf2e-household-magic/releases/latest/download/modul
 
 3. Enable the `Household Magic` module in your world.
 4. In Bonus Feats of your character, search `Household Magic` and add it as a bonus feat!
-5. Create a new spell entry and add the cantrips listed in the feat.
+5. Create a new spell entry and add the cantrip listed in the feat.
 
 ## Compatibility
 
-Tested on Foundry 14, but should work with future and probably past releases too.
+Works with Pathfinder 2e and Starfinder 2e. Tested on Foundry 14, but should work with future and probably past releases too.
 
 ## Contributing
 

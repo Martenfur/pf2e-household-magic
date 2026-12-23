@@ -1,12 +1,12 @@
 {
   "id": "household-magic",
   "title": "Household Magic",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
   },
-  "description": "<p>This module adds a new bonus feat for all magic users that allows them to perform simple feats of magic. This feat allows to cast the most basic and weaker cantrips for free and without affecting the cantrip limit.</p><p><br>Household Magic feat also includes a new Simple Illusion cantrip which, as the name suggests, allows to create basic illusions.</p><p></p><p>This feat aims to give rarely used/weaker cantrips more usage and make roleplaying more fun without affecting balance.</p><p></p><p></p>",
+  "description": "<p>Ever found it weird that you need to dedicate an entire cantrip slot just to magically ignite a candle, dry your shirt or really do any kind of basic magic?</p><p>Household Magic fixes that!</p><p>This module adds a new Household Magic bonus feat that all casters receive for free and that can be taken by non-castes as a general feat. It adds a Household Magic cantrip that doesn't take up a cantrip slot and acts as suped up Prestidigitation with some additional effects.</p><p></p><p><em>Balance considerations:</em> In order to keep the cantrip description from becoming a wall of text, most of the usual Pathfinder restrictions were cut and the wording was deliberately kept pretty loose. This means that the duty not to abuse Household Magic is on the GM and the players themselves.</p><p>This cantrip is meant to give players fun roleplay options, not to be used in a 4D scheme to break the game. Keep this in mind. : - )</p>",
   "flags": {
     "canUpload": true
   },
@@ -22,8 +22,20 @@
         "ASSISTANT": "OWNER"
       },
       "flags": {}
+    },
+    {
+      "name": "household-magic-sf2e",
+      "label": "Household Magic (SF2e)",
+      "path": "packs/household-magic-sf2e",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "sf2e",
+      "flags": {}
     }
   ],
   "manifest": "https://github.com/Martenfur/pf2e-household-magic/releases/latest/download/module.json",
-  "download": "https://github.com/Martenfur/pf2e-household-magic/releases/download/v1.1.0/household-magic-v1.1.0.zip"
+  "download": "https://github.com/Martenfur/pf2e-household-magic/releases/download/v2.0.0/household-magic-v2.0.0.zip"
 }
