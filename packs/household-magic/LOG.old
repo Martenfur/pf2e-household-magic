@@ -1,8 +1,6 @@
-2026/12/22-23:02:08.151931 7fff75fbefc0 Recovering log #209
-2026/12/22-23:02:08.154730 7fff75fbefc0 Delete type=0 #209
-2026/12/22-23:02:08.154759 7fff75fbefc0 Delete type=3 #207
-2026/12/22-23:47:09.784849 7fff74956fc0 Level-0 table #215: started
-2026/12/22-23:47:09.784863 7fff74956fc0 Level-0 table #215: 0 bytes OK
-2026/12/22-23:47:09.785758 7fff74956fc0 Delete type=0 #213
-2026/12/22-23:47:09.787660 7fff74956fc0 Manual compaction at level-0 from '!items!pqUm8TjDcVnMIqTQ' @ 72057594037927935 : 1 .. '!items!z0GL4Tc8MUm7LDhu' @ 0 : 0; will stop at (end)
-2026/12/22-23:47:09.787682 7fff74956fc0 Manual compaction at level-1 from '!items!pqUm8TjDcVnMIqTQ' @ 72057594037927935 : 1 .. '!items!z0GL4Tc8MUm7LDhu' @ 0 : 0; will stop at (end)
+2026/12/23-00:10:07.928268 7fff76fdefc0 Log #18: 0 ops saved to Table #21 OK
+2026/12/23-00:10:07.928336 7fff76fdefc0 Archiving /data/Data/modules/household-magic/packs/household-magic/000018.log: OK
+2026/12/23-00:10:07.928384 7fff76fdefc0 Table #20: 2 entries OK
+2026/12/23-00:10:07.928436 7fff76fdefc0 Archiving /data/Data/modules/household-magic/packs/household-magic/MANIFEST-000016: OK
+2026/12/23-00:10:07.928449 7fff76fdefc0 Archiving /data/Data/modules/household-magic/packs/household-magic/MANIFEST-000216: OK
+2026/12/23-00:10:07.929826 7fff76fdefc0 **** Repaired leveldb /data/Data/modules/household-magic/packs/household-magic; recovered 1 files; 2724 bytes. Some data may have been lost. ****
